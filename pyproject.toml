@@ -19,7 +19,7 @@ dependencies = [
     "contourpy==1.4.0",
     "curl_cffi==0.17.1",
     "cycler==0.12.1",
-    "debugpy==1.8.22",
+    "debugpy==1.8.23",
     "decorator==5.3.2",
     "executing==2.3.0",
     "fastjsonschema==2.22.3",
