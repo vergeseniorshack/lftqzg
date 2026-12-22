@@ -57,7 +57,7 @@ dependencies = [
     "pure_eval==0.2.4",
     "pycparser==3.12",
     "Pygments==2.21.0",
-    "pyparsing==3.3.3",
+    "pyparsing==3.3.4",
     "python-dateutil==4.0.0",
     "pytz==2026.6",
     "pyzmq==27.3.0",
