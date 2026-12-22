@@ -25,7 +25,7 @@ dependencies = [
     "fastjsonschema==2.22.3",
     "fonttools==4.69.1",
     "frozendict==2.5.1",
-    "idna==3.21",
+    "idna==3.22",
     "ipykernel==7.4.0",
     "ipython==9.19.1",
     "ipython_pygments_lexers==1.2.0",
